@@ -11,12 +11,13 @@ parent) crashes the game's compiler, which is its result.
 
 ## Why
 
-At least five projects read and write Neverwinter Nights: Enhanced Edition model files:
+At least six projects read and write Neverwinter Nights: Enhanced Edition model files:
 - [cleanmodels](https://github.com/plenarius/cleanmodels) (Go, with a Python port);
 - [Moonglow Toolset](https://github.com/jadzziaa/moonglow-toolset) (Rust, `crates/mg-mdl`);
 - [Neverblender](https://github.com/gyoerkaa/mdltools) (Python);
 - [NWNArmory](https://github.com/dunahan/nwnarmory) (Rust);
 - [nwnrs](https://github.com/urothis/nwnrs) (Rust);
+- [NWNCX:EE](https://github.com/nwncxee/cx) (Rust);
 - and older C++ tools (nwnmdlcomp / NWNExplorer, xoreos).
 
 Each one re-derives the format from the same thin sources. Each one learns the engine's real behaviour separately, usually from a bug report.
