@@ -17,7 +17,7 @@ At least six projects read and write Neverwinter Nights: Enhanced Edition model 
 - [Neverblender](https://github.com/gyoerkaa/mdltools) (Python);
 - [NWNArmory](https://github.com/dunahan/nwnarmory) (Rust);
 - [nwnrs](https://github.com/urothis/nwnrs) (Rust);
-- [NWNCX:EE](https://github.com/nwncxee/cx) (CX, Rust);
+- [NWNCX:EE](https://github.com/nwncxee/cx) (Rust);
 - and older C++ tools (nwnmdlcomp / NWNExplorer, xoreos).
 
 Each one re-derives the format from the same thin sources. Each one learns the engine's real behaviour separately, usually from a bug report.
